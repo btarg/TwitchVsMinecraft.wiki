@@ -7,3 +7,5 @@ Links:
 [Website](https://icrazyblaze.github.io/)
 
 [OAuth Key Generator](https://twitchapps.com/tmi)
+
+[Javadoc Code Documentation](https://icrazyblaze.github.io/TwitchVsMinecraft/)
